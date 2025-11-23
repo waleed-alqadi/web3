@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css?family=Merriweather:400,300,700');
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,700');
+
+/* الخطوط */
+h1, h4 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* صفوف */
+.row {
+  padding: 50px 0;
+}
+
+/* فاصل */
+.seperator {
+  margin-bottom: 30px;
+  width: 50px;
+  height: 3px;
+  background: #777;
+  border: none;
+  
+}
+
+/* العنوان */
+.title {
+  text-align: center;
+}
+
+.title h1 {
+  text-transform: uppercase;
+}
+
+.title .row {
+  padding: 50px 0 0;
+}
+
+.title .seperator {
+  margin: 0 auto 10px;
+}
+
+/* العناصر */
+.item {
+  position: relative;
+  margin-bottom: 30px;
+  min-height: 1px;
+  float: left;
+  -webkit-backface-visibility: hidden;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.item .item-in {
+  background: #fff;
+  padding: 40px;
+  position: relative;
+}
+
+.item .item-in::before {
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  height: 2px;
+  width: 0%;
+  background: #6eabdabf;
+  right: 0px;
+  transition: width 0.4s;
+}
+
+.item .item-in:hover::before {
+  width: 100%;
+}
+
+/* النصوص داخل العنصر */
+.item h4 {
+  font-size: 18px;
+  margin-top: 25px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color:#6eabdabf;
+}
+
+.item p {
+  font-size: 15px;
+}
+
+.item a {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #666666;
+  margin-top: 10px;
+  display: inline-block;
+  position: relative;
+}
+
+.item a i {
+  opacity: 0;
+  padding-left: 0px;
+  transition: 0.4s;
+  font-size: 24px;
+  display: inline-block;
+  top: 5px;
+  position: relative;
+}
+
+.item a:hover {
+  text-decoration: none;
+  
+}
+
+.item a:hover i {
+  padding-left: 10px;
+  opacity: 1;
+  font-weight: 300;
+}
+
+/* الأيقونات */
+.item .icon {
+  position: absolute;
+  top: 27px;
+  left: -16px;
+  cursor: pointer;
+}
+
+.item .icon a {
+  font-family: 'Merriweather', serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #999;
+  text-transform: none;
+}
+
+.item .icon svg {
+  width: 32px;
+  height: 32px;
+  float: left;
+}
+
+.item .icon .icon-topic {
+  opacity: 0;
+  padding-left: 0px;
+  transition: 0.4s;
+  display: inline-block;
+  top: 0px;
+  position: relative;
+}
+
+.item .icon:hover .icon-topic {
+  opacity: 1;
+  padding-left: 10px;
+}
+
+/* استجابة الشاشة */
+@media only screen and (max-width: 768px) {
+  .item .icon {
+    position: relative;
+    top: 0;
+    left: 0;
+  }
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  text-align: center;
+}
+
+.close-btn {
+  margin-top: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+.read-more-btn{
+background-color:#6eabdabf ;
+border: none;
+clip-path: polygon(0% 0%, 75% 0%, 100% 50%, 75% 100%, 0% 100%);
+
+
+
+
+}
+
+/* FOOTER */
+.footer {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 60px 0 20px;
+  margin-top: 60px;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  padding: 0 30px;
+}
+
+/* Title */
+.footer-logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.footer-desc {
+  margin-top: 10px;
+  line-height: 1.7;
+  color: #d1d5db;
+}
+
+/* Sections */
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #6eabda;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  color: #cbd5e1;
+}
+
+.footer-section ul li a {
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #6eabda;
+}
+
+/* Social Icons */
+.footer-social a {
+  font-size: 22px;
+  margin-right: 12px;
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #6eabda;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 15px;
+  color: #9ca3af;
+  border-top: 1px solid #1f2937;
+  padding-top: 15px;
+}
+
+/* --- Clients Section --- */
+
+.clients-section {
+  padding: 80px 20px;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+
+.clients-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.clients-title span {
+  color: #6eabda;
+}
+
+.clients-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.client-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120px;
+  transition: 0.3s;
+}
+
+.client-card img {
+  max-width: 100px;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.client-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.client-card:hover img {
+  opacity: 1;
+  transform: scale(1.06);
+}
